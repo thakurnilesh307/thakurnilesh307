@@ -1,31 +1,14 @@
-# Nilesh Thakur
+## Flive
 
-CS student at Northeastern. I got into programming through robotics, and I'm still most interested in code that controls something real. Outside of class I'm usually plane spotting at Logan, flying the A320 in FlightGear, or watching F1.
+[Flive](https://github.com/thakurnilesh307/Flive) is a live air traffic map for Boston Logan, JFK, and Heathrow. Zooming out shows flights worldwide.
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,ts,aws,git" alt="Python, Java, C++, TypeScript, AWS, Git" />
+<img src="flive.png" alt="Flive showing traffic at Logan" width="100%" />
 
-### Current work
-
-**Stretch Rubik's cube solver** (CS4610, with Leven Chen and Joe Chen)
-A Hello Robot Stretch solves a Rubik's cube using a motorized platform I designed that holds the bottom center. I worked on cube state detection, gripping, motion planning, and the control logic, and tested in MuJoCo before running on the real robot. It currently solves a cube in under 10 minutes.
-
-**ATC runway scheduling simulator**
-Python and Pygame radar display that schedules arrivals and departures, then compares the schedule against real traffic pulled from OpenSky's ADS-B data.
-
-I'm also looking for a Spring 2027 co-op in software or robotics.
-
-### Experience
-
-- **Pfizer** (externship): RAG search over scanned documents, with AWS Textract for OCR and Pinecone for retrieval
-- **Wayfair** (externship): data pipelines, validation checks, and automated reporting
-- **Northeastern Electric Racing**: C++ that opens the car's aero flaps on straights and closes them in tight corners based on track position
-
-### Projects
-
-**[Flive](https://github.com/thakurnilesh307/Flive)**
-Live air traffic map centered on Logan, JFK, and Heathrow, with worldwide coverage when you zoom out. It lists arrivals and departures and shows what each plane is doing, like whether it's on approach or taxiing to a runway.
-
-<img src="flive.png" alt="Flive showing live traffic at Logan" width="100%" />
+- Switch between BOS, JFK, and LHR, or search by callsign, airline, or airport
+- Counts of aircraft in view, inbound, and on approach
+- Arrivals, departures, and in-view tabs, sorted by distance from the map center
+- Each flight shows airline, aircraft type, altitude, speed, position, and status (taxiing, on ground, on approach), including the runway a plane is taxiing to
+- Light and dark themes
 
 <details>
 <summary>Architecture</summary>
@@ -36,16 +19,22 @@ Live air traffic map centered on Logan, JFK, and Heathrow, with worldwide covera
 </picture></a>
 </details>
 
+## Other projects
+
+**Stretch Rubik's cube solver**
+A Hello Robot Stretch solves a Rubik's cube with help from a motorized platform that holds and spins the bottom center. Covers cube state detection, gripping, motion planning, and control, with MuJoCo used for simulation. Solves a cube in under 10 minutes.
+
+**ATC runway scheduling simulator**
+Schedules arrivals and departures on a Pygame radar display and compares the schedule against ADS-B traffic from OpenSky.
+
 **[LiDAR-dev](https://github.com/thakurnilesh307/LiDAR-dev)**
-A raytraced LiDAR simulation I built to understand how the sensor works.
+LiDAR simulation using raytracing.
 
 **[neetcode-submissions](https://github.com/thakurnilesh307/neetcode-submissions)**
-My NeetCode solutions in Java.
-
-### Activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=thakurnilesh307&bg_color=00000000&hide_border=true&color=58a6ff&line=58a6ff&point=ffffff&area=true" alt="contribution graph" width="100%" />
+NeetCode solutions in Java.
 
 ---
+
+<img src="https://skillicons.dev/icons?i=python,java,cpp,ts,aws,git" alt="Python, Java, C++, TypeScript, AWS, Git" />
 
 [nilesh-thakur.vercel.app](https://nilesh-thakur.vercel.app/)
