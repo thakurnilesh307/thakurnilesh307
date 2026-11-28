@@ -1,123 +1,51 @@
-## Learning log
+# Nilesh Thakur
 
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=thakurnilesh307"><img src="https://www.gitskins.com/api/section/hero?username=thakurnilesh307&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F45780409%3Fu%3D935a4f95b3bf68e7894fdec28998199fa5ddfceb%26v%3D4" alt="thakurnilesh307 hero visual" /></a>
-</p>
+CS student at Northeastern. I got into programming through robotics, and I'm still most interested in code that controls something real. Outside of class I'm usually plane spotting at Logan, flying the A320 in FlightGear, or watching F1.
 
-**Nilesh** · Frontend or full-stack engineer
+<img src="https://skillicons.dev/icons?i=python,java,cpp,ts,aws,git" alt="Python, Java, C++, TypeScript, AWS, Git" />
 
-## Currently learning
+### Current work
 
-> Building useful things and learning in public.
+**Stretch Rubik's cube solver** (CS4610, with Leven Chen and Joe Chen)
+A Hello Robot Stretch solves a Rubik's cube using a motorized platform I designed that holds the bottom center. I worked on cube state detection, gripping, motion planning, and the control logic, and tested in MuJoCo before running on the real robot. It currently solves a cube in under 10 minutes.
 
-**Learning next**
+**ATC runway scheduling simulator**
+Python and Pygame radar display that schedules arrivals and departures, then compares the schedule against real traffic pulled from OpenSky's ADS-B data.
 
-- CSS
-- Python
-- TypeScript
+I'm also looking for a Spring 2027 co-op in software or robotics.
 
-📍 Based in **Boston, MA** · 🏢 Working at **Northeastern University** · 🌐 [Website](https://nilesh-thakur.vercel.app/) · 👥 **7** followers · **8** following
+### Experience
 
-## Tools I’m practicing
+- **Pfizer** (externship): RAG search over scanned documents, with AWS Textract for OCR and Pinecone for retrieval
+- **Wayfair** (externship): data pipelines, validation checks, and automated reporting
+- **Northeastern Electric Racing**: C++ that opens the car's aero flaps on straights and closes them in tight corners based on track position
 
-- **CSS** · 65%
-- **Python** · 14%
-- **TypeScript** · 11%
-- **HTML** · 5%
-- **Java** · 3%
-- **C#** · 1%
+### Projects
 
-## Projects in progress
+**[Flive](https://github.com/thakurnilesh307/Flive)**
+Live air traffic map centered on Logan, JFK, and Heathrow, with worldwide coverage when you zoom out. It lists arrivals and departures and shows what each plane is doing, like whether it's on approach or taxiing to a runway.
+
+<img src="flive.png" alt="Flive showing live traffic at Logan" width="100%" />
 
 <details>
-<summary><b>Flive</b> · Python</summary>
-
-A selected project from this GitHub profile.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/thakurnilesh307/Flive)
-</details>
-
-<details>
-<summary><b>CSLab1</b> · open source</summary>
-
-A selected project from this GitHub profile.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/thakurnilesh307/CSLab1)
-</details>
-
-<details>
-<summary><b>neetcode-submissions</b> · Java</summary>
-
-My NeetCode.io problem submissions<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/thakurnilesh307/neetcode-submissions)
-</details>
-
-<details>
-<summary><b>HowToThrowRock</b> · Python</summary>
-
-A selected project from this GitHub profile.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/thakurnilesh307/HowToThrowRock)
-</details>
-
-<details>
-<summary><b>Nilesh-Thakur</b> · TypeScript</summary>
-
-A selected project from this GitHub profile.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/thakurnilesh307/Nilesh-Thakur)
-</details>
-
-<details>
-<summary><b>LiDAR-dev</b> · Python</summary>
-
-Explores LiDAR via raytracing<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/thakurnilesh307/LiDAR-dev)
-</details>
-
-## Progress so far
-
-- **Current streak:** 1 days
-- **Longest streak:** 7 days
-- **Active days:** 58 days
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=thakurnilesh307&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F45780409%3Fu%3D935a4f95b3bf68e7894fdec28998199fa5ddfceb%26v%3D4" alt="thakurnilesh307 stats visual" />
-</p>
-
-## Learning streak
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=thakurnilesh307&theme=neon" alt="thakurnilesh307 contribution activity" />
-</p>
-
-## Say hello
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=thakurnilesh307&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F45780409%3Fu%3D935a4f95b3bf68e7894fdec28998199fa5ddfceb%26v%3D4" alt="thakurnilesh307 social visual" />
-</p>
-
-<a href="https://github.com/thakurnilesh307">GitHub</a> · <a href="https://nilesh-thakur.vercel.app/">Website</a>
-
-<p align="center"><sub>Nilesh · Learning profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=thakurnilesh307">GitSkins</a></sub></p>
-
-<!-- gitskins:architecture -->
-### How [Flive](https://github.com/thakurnilesh307/Flive) works
-
-Flive is a live air-traffic map centered on Boston Logan, JFK and Heathrow, with worldwide coverage when zoomed out.
+<summary>Architecture</summary>
 
 <a href="https://github.com/thakurnilesh307/Flive"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/repo-diagram/image?owner=thakurnilesh307&amp;repo=Flive&amp;theme=dark&amp;v=1795907109919">
-  <img alt="Architecture diagram of thakurnilesh307/Flive" src="https://www.gitskins.com/api/repo-diagram/image?owner=thakurnilesh307&amp;repo=Flive&amp;theme=light&amp;v=1795907109919">
+  <img alt="Architecture diagram of Flive" src="https://www.gitskins.com/api/repo-diagram/image?owner=thakurnilesh307&amp;repo=Flive&amp;theme=light&amp;v=1795907109919">
 </picture></a>
+</details>
 
-<sub>Drawn from the code by <a href="https://www.gitskins.com">GitSkins</a></sub>
-<!-- /gitskins:architecture -->
+**[LiDAR-dev](https://github.com/thakurnilesh307/LiDAR-dev)**
+A raytraced LiDAR simulation I built to understand how the sensor works.
+
+**[neetcode-submissions](https://github.com/thakurnilesh307/neetcode-submissions)**
+My NeetCode solutions in Java.
+
+### Activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=thakurnilesh307&bg_color=00000000&hide_border=true&color=58a6ff&line=58a6ff&point=ffffff&area=true" alt="contribution graph" width="100%" />
+
+---
+
+[nilesh-thakur.vercel.app](https://nilesh-thakur.vercel.app/)
